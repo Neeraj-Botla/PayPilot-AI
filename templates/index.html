@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PayPilot AI | Government Payment Processing</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="top-nav">
+        <div class="nav-brand">
+            <div class="brand-icon"><i class="fas fa-shield-halved"></i></div>
+            <div class="brand-text">
+                <span class="brand-name">PayPilot</span>
+                <span class="brand-ai">AI</span>
+                <span class="brand-tag">GOV</span>
+            </div>
+        </div>
+        <div class="nav-center">
+            <div class="system-status">
+                <span class="status-dot active"></span>
+                <span class="status-text">SYSTEM ONLINE</span>
+                <span class="status-divider">|</span>
+                <span class="security-level">SECURE CONNECTION</span>
+            </div>
+        </div>
+        <div class="nav-right">
+            <div class="notification-bell">
+                <i class="fas fa-bell"></i>
+                <span class="notification-badge">3</span>
+            </div>
+            <div class="user-profile">
+                <div class="user-avatar"><span>CD</span></div>
+                <div class="user-info">
+                    <span class="user-name">Cmdr. Davis</span>
+                    <span class="user-role">Financial Officer</span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-layout">
+        <aside class="sidebar">
+            <div class="sidebar-section">
+                <span class="section-label">OPERATIONS</span>
+                <ul class="nav-menu">
+                    <li class="nav-item active">
+                        <a href="#" class="nav-link"><i class="fas fa-chart-line"></i><span>Dashboard</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-file-invoice-dollar"></i><span>Invoices</span><span class="nav-badge">12</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-money-bill-transfer"></i><span>Payments</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-users"></i><span>Contractors</span></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <span class="section-label">INTELLIGENCE</span>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-brain"></i><span>AI Analysis</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-shield-virus"></i><span>Fraud Detection</span><span class="nav-badge alert">2</span></a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link"><i class="fas fa-file-contract"></i><span>Compliance</span></a>
+                    </li>
+                </ul>
+            </div>
+            <div class="sidebar-section">
+                <span class="section-label">SYSTEM</span>
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-gear"></i><span>Settings</span></a></li>
+                    <li class="nav-item"><a href="#" class="nav-link"><i class="fas fa-right-from-bracket"></i><span>Logout</span></a></li>
+                </ul>
+            </div>
+            <div class="sidebar-footer">
+                <div class="version-info">
+                    <span>PayPilot AI v3.2.1</span>
+                    <span>Build 2026.06.30</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="page-header">
+                <div class="header-left">
+                    <h1 class="page-title">Command Dashboard</h1>
+                    <p class="page-subtitle">Real-time payment processing & AI intelligence overview</p>
+                </div>
+                <div class="header-right">
+                    <div class="date-display">
+                        <i class="fas fa-calendar"></i>
+                        <span id="current-date">Loading...</span>
+                    </div>
+                    <button class="btn btn-primary"><i class="fas fa-plus"></i>New Payment</button>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon bg-green"><i class="fas fa-wallet"></i></div>
+                        <span class="stat-trend positive"><i class="fas fa-arrow-trend-up"></i> +12.4%</span>
+                    </div>
+                    <div class="stat-body">
+                        <span class="stat-value">$4.2M</span>
+                        <span class="stat-label">Total Processed</span>
+                    </div>
+                    <div class="stat-footer">
+                        <div class="stat-bar"><div class="stat-bar-fill" style="width:78%"></div></div>
+                        <span>78% of monthly target</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon bg-amber"><i class="fas fa-clock"></i></div>
+                        <span class="stat-trend neutral"><i class="fas fa-minus"></i> 0.0%</span>
+                    </div>
+                    <div class="stat-body">
+                        <span class="stat-value">142</span>
+                        <span class="stat-label">Pending Approvals</span>
+                    </div>
+                    <div class="stat-footer">
+                        <div class="stat-bar"><div class="stat-bar-fill bg-amber" style="width:45%"></div></div>
+                        <span>45 require urgent review</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon bg-red"><i class="fas fa-triangle-exclamation"></i></div>
+                        <span class="stat-trend negative"><i class="fas fa-arrow-trend-down"></i> -3.2%</span>
+                    </div>
+                    <div class="stat-body">
+                        <span class="stat-value">8</span>
+                        <span class="stat-label">Flagged Transactions</span>
+                    </div>
+                    <div class="stat-footer">
+                        <div class="stat-bar"><div class="stat-bar-fill bg-red" style="width:12%"></div></div>
+                        <span>2 critical alerts</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-header">
+                        <div class="stat-icon bg-cyan"><i class="fas fa-robot"></i></div>
+                        <span class="stat-trend positive"><i class="fas fa-arrow-trend-up"></i> +28.7%</span>
+                    </div>
+                    <div class="stat-body">
+                        <span class="stat-value">94.2%</span>
+                        <span class="stat-label">AI Accuracy Rate</span>
+                    </div>
+                    <div class="stat-footer">
+                        <div class="stat-bar"><div class="stat-bar-fill bg-cyan" style="width:94%"></div></div>
+                        <span>Last 30 days analysis</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="main-grid">
+                <div class="panel upload-panel">
+                    <div class="panel-header">
+                        <div class="panel-title"><i class="fas fa-cloud-arrow-up"></i><span>Invoice Intelligence Upload</span></div>
+                        <div class="panel-actions"><button class="btn-icon" title="Help"><i class="fas fa-circle-question"></i></button></div>
+                    </div>
+                    <div class="panel-body">
+                        <div class="upload-zone" id="upload-zone">
+                            <div class="upload-content">
+                                <div class="upload-icon"><i class="fas fa-file-invoice"></i></div>
+                                <h3 class="upload-title">Drop invoice files here</h3>
+                                <p class="upload-desc">or click to browse from your secure device</p>
+                                <div class="upload-formats">
+                                    <span class="format-tag">PDF</span><span class="format-tag">PNG</span><span class="format-tag">JPG</span><span class="format-tag">TIFF</span>
+                                </div>
+                            </div>
+                            <input type="file" id="file-input" class="file-input" accept=".pdf,.png,.jpg,.jpeg,.tif,.tiff" multiple>
+                        </div>
+                        <div class="uploaded-files" id="uploaded-files"></div>
+                        <div class="upload-actions">
+                            <button class="btn btn-secondary" id="clear-btn"><i class="fas fa-trash-can"></i>Clear All</button>
+                            <button class="btn btn-analyze" id="analyze-btn" disabled>
+                                <i class="fas fa-microchip"></i>
+                                <span class="btn-text">Initiate AI Analysis</span>
+                                <div class="btn-loader"><div class="loader-ring"></div></div>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel results-panel">
+                    <div class="panel-header">
+                        <div class="panel-title"><i class="fas fa-brain"></i><span>AI Analysis Results</span></div>
+                        <div class="panel-status" id="ai-status">
+                            <span class="status-indicator idle"></span><span class="status-text">Standby</span>
+                        </div>
+                    </div>
+                    <div class="panel-body">
+                        <div class="ai-placeholder" id="ai-placeholder">
+                            <div class="placeholder-icon"><i class="fas fa-robot"></i></div>
+                            <h3>AI Engine Standby</h3>
+                            <p>Upload invoices and initiate analysis to view AI-powered insights, fraud detection, and compliance verification.</p>
+                            <div class="ai-features">
+                                <div class="feature-item"><i class="fas fa-check-circle"></i><span>OCR Text Extraction</span></div>
+                                <div class="feature-item"><i class="fas fa-check-circle"></i><span>Anomaly Detection</span></div>
+                                <div class="feature-item"><i class="fas fa-check-circle"></i><span>Compliance Check</span></div>
+                                <div class="feature-item"><i class="fas fa-check-circle"></i><span>Vendor Verification</span></div>
+                            </div>
+                        </div>
+                        <div class="ai-results" id="ai-results" style="display:none;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel transactions-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i class="fas fa-list"></i><span>Recent Transactions</span></div>
+                    <div class="panel-actions">
+                        <div class="search-box"><i class="fas fa-magnifying-glass"></i><input type="text" placeholder="Search transactions..."></div>
+                        <button class="btn btn-sm btn-secondary"><i class="fas fa-filter"></i>Filter</button>
+                        <button class="btn btn-sm btn-secondary"><i class="fas fa-download"></i>Export</button>
+                    </div>
+                </div>
+                <div class="panel-body">
+                    <div class="table-responsive">
+                        <table class="data-table">
+                            <thead>
+                                <tr><th>ID</th><th>Vendor</th><th>Amount</th><th>Department</th><th>Status</th><th>AI Score</th><th>Date</th><th>Actions</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><span class="tx-id">#TX-2026-0892</span></td>
+                                    <td><div class="vendor-cell"><div class="vendor-avatar">AC</div><div class="vendor-info"><span class="vendor-name">Apex Contractors LLC</span><span class="vendor-id">VEN-4402</span></div></div></td>
+                                    <td><span class="amount">$142,500.00</span></td>
+                                    <td><span class="dept-tag">Defense Logistics</span></td>
+                                    <td><span class="status-badge approved">Approved</span></td>
+                                    <td><div class="score-bar"><div class="score-fill" style="width:96%"></div><span>96</span></div></td>
+                                    <td><span class="date">Jun 28, 2026</span></td>
+                                    <td><button class="btn-icon-sm"><i class="fas fa-eye"></i></button><button class="btn-icon-sm"><i class="fas fa-ellipsis-vertical"></i></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="tx-id">#TX-2026-0891</span></td>
+                                    <td><div class="vendor-cell"><div class="vendor-avatar">TG</div><div class="vendor-info"><span class="vendor-name">Titan Group Inc.</span><span class="vendor-id">VEN-2187</span></div></div></td>
+                                    <td><span class="amount">$89,200.00</span></td>
+                                    <td><span class="dept-tag">Cyber Command</span></td>
+                                    <td><span class="status-badge pending">Pending</span></td>
+                                    <td><div class="score-bar"><div class="score-fill" style="width:72%"></div><span>72</span></div></td>
+                                    <td><span class="date">Jun 28, 2026</span></td>
+                                    <td><button class="btn-icon-sm"><i class="fas fa-eye"></i></button><button class="btn-icon-sm"><i class="fas fa-ellipsis-vertical"></i></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="tx-id">#TX-2026-0890</span></td>
+                                    <td><div class="vendor-cell"><div class="vendor-avatar">SF</div><div class="vendor-info"><span class="vendor-name">ShieldForce Systems</span><span class="vendor-id">VEN-6651</span></div></div></td>
+                                    <td><span class="amount">$234,800.00</span></td>
+                                    <td><span class="dept-tag">Intelligence</span></td>
+                                    <td><span class="status-badge flagged">Flagged</span></td>
+                                    <td><div class="score-bar"><div class="score-fill low" style="width:34%"></div><span>34</span></div></td>
+                                    <td><span class="date">Jun 27, 2026</span></td>
+                                    <td><button class="btn-icon-sm"><i class="fas fa-eye"></i></button><button class="btn-icon-sm"><i class="fas fa-ellipsis-vertical"></i></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="tx-id">#TX-2026-0889</span></td>
+                                    <td><div class="vendor-cell"><div class="vendor-avatar">NV</div><div class="vendor-info"><span class="vendor-name">NovaVantage Corp</span><span class="vendor-id">VEN-3309</span></div></div></td>
+                                    <td><span class="amount">$67,450.00</span></td>
+                                    <td><span class="dept-tag">Operations</span></td>
+                                    <td><span class="status-badge approved">Approved</span></td>
+                                    <td><div class="score-bar"><div class="score-fill" style="width:91%"></div><span>91</span></div></td>
+                                    <td><span class="date">Jun 27, 2026</span></td>
+                                    <td><button class="btn-icon-sm"><i class="fas fa-eye"></i></button><button class="btn-icon-sm"><i class="fas fa-ellipsis-vertical"></i></button></td>
+                                </tr>
+                                <tr>
+                                    <td><span class="tx-id">#TX-2026-0888</span></td>
+                                    <td><div class="vendor-cell"><div class="vendor-avatar">IR</div><div class="vendor-info"><span class="vendor-name">IronRidge Defense</span><span class="vendor-id">VEN-5523</span></div></div></td>
+                                    <td><span class="amount">$312,000.00</span></td>
+                                    <td><span class="dept-tag">Strategic Command</span></td>
+                                    <td><span class="status-badge processing">Processing</span></td>
+                                    <td><div class="score-bar"><div class="score-fill" style="width:85%"></div><span>85</span></div></td>
+                                    <td><span class="date">Jun 26, 2026</span></td>
+                                    <td><button class="btn-icon-sm"><i class="fas fa-eye"></i></button><button class="btn-icon-sm"><i class="fas fa-ellipsis-vertical"></i></button></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="table-footer">
+                        <span class="showing-text">Showing 1-5 of 1,247 transactions</span>
+                        <div class="pagination">
+                            <button class="page-btn" disabled><i class="fas fa-chevron-left"></i></button>
+                            <button class="page-btn active">1</button>
+                            <button class="page-btn">2</button>
+                            <button class="page-btn">3</button>
+                            <span class="page-ellipsis">...</span>
+                            <button class="page-btn">250</button>
+                            <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel activity-panel">
+                <div class="panel-header">
+                    <div class="panel-title"><i class="fas fa-timeline"></i><span>System Activity Log</span></div>
+                </div>
+                <div class="panel-body">
+                    <div class="activity-timeline">
+                        <div class="activity-item">
+                            <div class="activity-icon success"><i class="fas fa-check"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-text">Invoice <strong>#INV-2026-4451</strong> approved by AI with 96% confidence</p>
+                                <span class="activity-time">2 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon warning"><i class="fas fa-triangle-exclamation"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-text">Anomaly detected in transaction <strong>#TX-2026-0890</strong> — flagged for manual review</p>
+                                <span class="activity-time">15 minutes ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon info"><i class="fas fa-robot"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-text">AI model updated to v3.2.1 — fraud detection accuracy improved by 4.3%</p>
+                                <span class="activity-time">1 hour ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon success"><i class="fas fa-file-invoice"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-text">Batch payment of <strong>$1.2M</strong> processed to 14 vendors</p>
+                                <span class="activity-time">3 hours ago</span>
+                            </div>
+                        </div>
+                        <div class="activity-item">
+                            <div class="activity-icon info"><i class="fas fa-user-shield"></i></div>
+                            <div class="activity-content">
+                                <p class="activity-text">Security audit completed — all systems compliant with NIST standards</p>
+                                <span class="activity-time">5 hours ago</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
